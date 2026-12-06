@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A practice course in which learners design, negotiate and govern recognition agreements for credentials between organisations, countries and sectors.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -92,34 +93,7 @@ Choose the model by asking three questions. How many parties will take part? How
 
 Most agreements share the same building blocks. The graphic shows the structure this course uses.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Structure of a recognition agreement</title>
-  <desc>A navy box labelled Recognition agreement at the top. Below it are four boxes in a row: Parties and scope in lime, Quality expectations in cyan, Evidence exchange in orange, and Governance and review in lime. A final line at the bottom reads Annexes: quality criteria, data and evidence formats, contacts.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="250" y="30" width="300" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="72" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" fill="#FFFFFF">Recognition agreement</text>
-  <line x1="400" y1="100" x2="400" y2="140" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="100" y1="140" x2="700" y2="140" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="100" y1="140" x2="100" y2="170" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="300" y1="140" x2="300" y2="170" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="500" y1="140" x2="500" y2="170" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="700" y1="140" x2="700" y2="170" stroke="#D8E2E9" stroke-width="2"/>
-  <rect x="20" y="170" width="170" height="110" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="105" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Parties</text>
-  <text x="105" y="238" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">and scope</text>
-  <rect x="215" y="170" width="170" height="110" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="300" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Quality</text>
-  <text x="300" y="238" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">expectations</text>
-  <rect x="415" y="170" width="170" height="110" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="500" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Evidence</text>
-  <text x="500" y="238" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">exchange</text>
-  <rect x="610" y="170" width="170" height="110" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="695" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Governance</text>
-  <text x="695" y="238" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">and review</text>
-  <rect x="20" y="320" width="760" height="70" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="361" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Annexes: quality criteria, data and evidence formats, contacts</text>
-  <text x="400" y="425" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Colours show the main party type: lime associations and policy, cyan providers, orange employers</text>
-</svg>
+![Structure of a recognition agreement](images/fig-01-structure-of-a-recognition-a.svg)
 
 The body of the agreement states the principles and obligations. The annexes hold the detail that changes more often, such as quality criteria and data formats. Keeping detail in annexes means you can update it without reopening the whole agreement.
 
@@ -238,28 +212,7 @@ Most quality criteria fall into four areas. Use them as a checklist when you bui
 
 The graphic shows how the four areas fit together around the credential.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Four areas of quality expectation</title>
-  <desc>A navy circle labelled Credential sits in the centre. Four boxes surround it: Issuer quality in cyan at top left, Learning outcomes and level in cyan at top right, Assessment and evidence in orange at bottom left, and Credential integrity in lime at bottom right. Lines connect each box to the circle.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <line x1="260" y1="120" x2="350" y2="195" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="540" y1="120" x2="450" y2="195" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="260" y1="330" x2="350" y2="255" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="540" y1="330" x2="450" y2="255" stroke="#D8E2E9" stroke-width="2"/>
-  <circle cx="400" cy="225" r="65" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#FFFFFF">Credential</text>
-  <rect x="60" y="60" width="230" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="175" y="106" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Issuer quality</text>
-  <rect x="510" y="60" width="230" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="625" y="96" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Learning outcomes</text>
-  <text x="625" y="118" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">and level</text>
-  <rect x="60" y="310" width="230" height="80" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="175" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Assessment</text>
-  <text x="175" y="368" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">and evidence</text>
-  <rect x="510" y="310" width="230" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="625" y="356" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Credential integrity</text>
-  <text x="400" y="430" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Colours: cyan providers, orange employers, lime associations and policy</text>
-</svg>
+![Four areas of quality expectation](images/fig-02-four-areas-of-quality-expect.svg)
 
 ### Writing criteria that a partner can check
 
@@ -386,10 +339,8 @@ When parties sit in different countries, three kinds of difference appear in alm
 Several shared reference points help parties compare credentials. This course names them without going into every detail, and you should check current texts before relying on them.
 
 - The **European Qualifications Framework (EQF)** is an eight-level reference that national frameworks refer to. Many European countries have referenced their frameworks to it.
-- The **Council Recommendation on a European approach to micro-credentials for lifelong learning and employability (2022)** sets out a common description of a micro-credential and standard elements for describing one, along with principles for quality, transparency, recognition and portability. Its status is **Established**: it is a stable reference. Watch for Commission implementation reporting and national transpositions, which differ between Member States. <!-- VERIFY: current state of national transpositions and Commission implementation reports before use in live sessions. -->
-- The **EUDI Wallet under eIDAS 2.0** is an **Emerging** topic. Member States must offer at least one wallet by 24 December 2026. Germany plans its state wallet ("d-you") for 2 January 2027, with basic functions first. Regulated private sectors must accept the wallet about one year after issuance starts. Readiness varies widely between Member States. Do not assume that a partner's country has a working wallet or that educational credentials can be carried in it on a given date. <!-- VERIFY: current rollout status of national wallets and any scope for educational credentials. -->
-
-Status as of November 2026; check before publishing.
+- The **Council Recommendation on a European approach to micro-credentials for lifelong learning and employability (2022)** sets out a common description of a micro-credential and standard elements for describing one, along with principles for quality, transparency, recognition and portability. Its status is **Established**: it is a stable reference. Watch for Commission implementation reporting and national transpositions, which differ between Member States.- The **EUDI Wallet under eIDAS 2.0** is an **Emerging** topic. Member States must offer at least one wallet by 24 December 2026. Germany plans its state wallet ("d-you") for 2 January 2027, with basic functions first. Regulated private sectors must accept the wallet about one year after issuance starts. Readiness varies widely between Member States. Do not assume that a partner's country has a working wallet or that educational credentials can be carried in it on a given date.
+Status: November 2026.
 
 For agreements, these reference points offer vocabulary and a starting method. They do not remove the need to check the facts for each partner country.
 
@@ -397,47 +348,7 @@ For agreements, these reference points offer vocabulary and a starting method. T
 
 The graphic shows a simple comparison grid for an agreement between partners in three countries. The country names are placeholders. The point is the method: for each country, record the same questions in the same order.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Comparison grid for three countries</title>
-  <desc>A table with three columns for Country A, Country B and Country C, and three rows for legal status of the profession, language of credentials and level reference. Cells show example entries: regulated, partly regulated and open; national language only, two languages and English; and national framework level 6, level 5 and no framework level. A note says the entries are illustrative.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="20" y="30" width="170" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="105" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Question</text>
-  <rect x="200" y="30" width="190" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="295" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Country A</text>
-  <rect x="400" y="30" width="190" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="495" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Country B</text>
-  <rect x="600" y="30" width="180" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="690" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Country C</text>
-  <rect x="20" y="105" width="170" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="105" y="140" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Legal status of</text>
-  <text x="105" y="162" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">the profession</text>
-  <rect x="200" y="105" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="295" y="151" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Regulated</text>
-  <rect x="400" y="105" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="495" y="151" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Partly regulated</text>
-  <rect x="600" y="105" width="180" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="690" y="151" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Open</text>
-  <rect x="20" y="200" width="170" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="105" y="235" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Language of</text>
-  <text x="105" y="257" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">credentials</text>
-  <rect x="200" y="200" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="295" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">National language</text>
-  <rect x="400" y="200" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="495" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Two languages</text>
-  <rect x="600" y="200" width="180" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="690" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">English</text>
-  <rect x="20" y="295" width="170" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="105" y="330" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Level</text>
-  <text x="105" y="352" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">reference</text>
-  <rect x="200" y="295" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="295" y="341" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Framework level 6</text>
-  <rect x="400" y="295" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="495" y="341" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Framework level 5</text>
-  <rect x="600" y="295" width="180" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="690" y="341" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">No framework level</text>
-  <text x="400" y="420" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">All entries are illustrative placeholders, not real country data</text>
-</svg>
+![Comparison grid for three countries](images/fig-03-comparison-grid-for-three-co.svg)
 
 ### Clauses that handle differences
 
@@ -454,8 +365,7 @@ Data protection deserves its own clause. State which personal data is exchanged,
 
 A professional body for accountants in one country (lime) wants to recognise a short finance micro-credential from a college in a neighbouring country (cyan) as partial evidence for its continuing development scheme. A multinational's corporate academy (orange) also wants to use the same credential for its regional finance team.
 
-The programme lead builds the comparison grid. The professional body's country regulates the profession. The college's country does not. The college's credential is issued in the local language only. Its level is stated on a national framework that the college's country has referenced to the EQF, but the professional body uses a different internal scale. <!-- VERIFY: any real referencing claims before turning this into a live case. -->
-
+The programme lead builds the comparison grid. The professional body's country regulates the profession. The college's country does not. The college's credential is issued in the local language only. Its level is stated on a national framework that the college's country has referenced to the EQF, but the professional body uses a different internal scale.
 They agree these clauses:
 
 - The agreement is a memorandum of understanding between the professional body and the college. It does not alter any rule on who may practise the profession.
@@ -561,30 +471,7 @@ Good governance is proportionate. A light letter of agreement between two organi
 
 The graphic shows the cycle that keeps an agreement alive.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Governance cycle of a recognition agreement</title>
-  <desc>Four labelled boxes arranged in a loop with arrows between them: Monitor in cyan at the top, Review in lime on the right, Decide and amend in orange at the bottom, Communicate in navy on the left. A centre label reads Agreement owners. A note says the cycle repeats at agreed dates and after triggers such as a change in law or a quality incident.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <defs>
-    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
-      <path d="M0,0 L10,5 L0,10 z" fill="#02375B"/>
-    </marker>
-  </defs>
-  <rect x="300" y="30" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="72" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B">Monitor</text>
-  <rect x="560" y="170" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B">Review</text>
-  <rect x="300" y="310" width="200" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="352" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B">Decide and amend</text>
-  <rect x="40" y="170" width="200" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#FFFFFF">Communicate</text>
-  <line x1="500" y1="65" x2="600" y2="165" stroke="#02375B" stroke-width="2" marker-end="url(#arrow)"/>
-  <line x1="640" y1="240" x2="520" y2="315" stroke="#02375B" stroke-width="2" marker-end="url(#arrow)"/>
-  <line x1="300" y1="345" x2="200" y2="245" stroke="#02375B" stroke-width="2" marker-end="url(#arrow)"/>
-  <line x1="180" y1="170" x2="300" y2="85" stroke="#02375B" stroke-width="2" marker-end="url(#arrow)"/>
-  <text x="400" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Agreement owners</text>
-  <text x="400" y="420" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">The cycle repeats at agreed dates and after triggers such as a change in law or a quality incident</text>
-</svg>
+![Governance cycle of a recognition agreement](images/fig-04-governance-cycle-of-a-recogn.svg)
 
 ### Protecting trust and value
 
@@ -842,18 +729,15 @@ Protecting earners who relied on the agreement is part of trustworthiness. A sta
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
-- Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability, Official Journal of the European Union. Search the EUR-Lex database for the title. <!-- VERIFY: OJ reference and publication details before listing a citation. -->
-- Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework (eIDAS 2.0), Official Journal of the European Union. Search EUR-Lex for the title. <!-- VERIFY: regulation number and article references; check current Commission guidance on wallet implementation. -->
-- Recommendation of the European Parliament and of the Council on the European Qualifications Framework for lifelong learning (2017 revision), Official Journal of the European Union. Search EUR-Lex for the title. <!-- VERIFY: exact title and date of the recommendation. -->
-- ICoBC Credentialing Skills Framework (ICSF), published by the International Council on Badges and Credentials, Berlin. Obtain the current version from ICoBC.
-- ICoBC course ICB-P17 Engaging Verifiers and Employers (prerequisite). Available in the ICoBC Kursbibliothek.
+- Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability, Official Journal of the European Union. Search the EUR-Lex database for the title.- Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework (eIDAS 2.0), Official Journal of the European Union. Search EUR-Lex for the title.- Recommendation of the European Parliament and of the Council on the European Qualifications Framework for lifelong learning (2017 revision), Official Journal of the European Union. Search EUR-Lex for the title.- ICoBC Credentialing Skills Framework (ICSF), published by the International Council on Badges and Credentials, Berlin. Obtain the current version from ICoBC.
+- ICoBC course ICB-P17 Engaging Verifiers and Employers (prerequisite). Available in the ICoBC course library.
 
 <details>
 <summary>Facilitator notes</summary>
 
-**Before publishing.** Check every item marked VERIFY. Confirm the current status of the Council Recommendation implementation reports, national transpositions, and the national wallet rollouts relevant to your cohort. Update the "Status as of" line with the date of your check.
+**Before each delivery.** Confirm the current status of the Council Recommendation implementation reports, national transpositions, and the national wallet rollouts relevant to your cohort. Update the "Status as of" line with the date of your check.
 
 **Local sources.** Add national qualifications framework sources and your national authority for recognition of professional qualifications for the countries in your cohort, after confirming that they exist and are current.
 

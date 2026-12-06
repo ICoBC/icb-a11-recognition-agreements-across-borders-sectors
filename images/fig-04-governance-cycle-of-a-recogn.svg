@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Governance cycle of a recognition agreement</title>
+  <desc>Four labelled boxes arranged in a loop with arrows between them: Monitor in cyan at the top, Review in lime on the right, Decide and amend in orange at the bottom, Communicate in navy on the left. A centre label reads Agreement owners. A note says the cycle repeats at agreed dates and after triggers such as a change in law or a quality incident.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#02375B"/>
+    </marker>
+  </defs>
+  <rect x="300" y="30" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="72" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B">Monitor</text>
+  <rect x="560" y="170" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="660" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B">Review</text>
+  <rect x="300" y="310" width="200" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="352" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B">Decide and amend</text>
+  <rect x="40" y="170" width="200" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="140" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#FFFFFF">Communicate</text>
+  <line x1="500" y1="65" x2="600" y2="165" stroke="#02375B" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="640" y1="240" x2="520" y2="315" stroke="#02375B" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="300" y1="345" x2="200" y2="245" stroke="#02375B" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="180" y1="170" x2="300" y2="85" stroke="#02375B" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="400" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Agreement owners</text>
+  <text x="400" y="420" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">The cycle repeats at agreed dates and after triggers such as a change in law or a quality incident</text>
+</svg>

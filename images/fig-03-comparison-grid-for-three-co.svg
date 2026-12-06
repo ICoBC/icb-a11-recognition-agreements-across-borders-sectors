@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Comparison grid for three countries</title>
+  <desc>A table with three columns for Country A, Country B and Country C, and three rows for legal status of the profession, language of credentials and level reference. Cells show example entries: regulated, partly regulated and open; national language only, two languages and English; and national framework level 6, level 5 and no framework level. A note says the entries are illustrative.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="20" y="30" width="170" height="60" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="105" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Question</text>
+  <rect x="200" y="30" width="190" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="295" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Country A</text>
+  <rect x="400" y="30" width="190" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="495" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Country B</text>
+  <rect x="600" y="30" width="180" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="690" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Country C</text>
+  <rect x="20" y="105" width="170" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="105" y="140" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Legal status of</text>
+  <text x="105" y="162" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">the profession</text>
+  <rect x="200" y="105" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="295" y="151" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Regulated</text>
+  <rect x="400" y="105" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="495" y="151" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Partly regulated</text>
+  <rect x="600" y="105" width="180" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="690" y="151" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Open</text>
+  <rect x="20" y="200" width="170" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="105" y="235" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Language of</text>
+  <text x="105" y="257" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">credentials</text>
+  <rect x="200" y="200" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="295" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">National language</text>
+  <rect x="400" y="200" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="495" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Two languages</text>
+  <rect x="600" y="200" width="180" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="690" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">English</text>
+  <rect x="20" y="295" width="170" height="80" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="105" y="330" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Level</text>
+  <text x="105" y="352" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">reference</text>
+  <rect x="200" y="295" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="295" y="341" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Framework level 6</text>
+  <rect x="400" y="295" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="495" y="341" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Framework level 5</text>
+  <rect x="600" y="295" width="180" height="80" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="690" y="341" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">No framework level</text>
+  <text x="400" y="420" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">All entries are illustrative placeholders, not real country data</text>
+</svg>

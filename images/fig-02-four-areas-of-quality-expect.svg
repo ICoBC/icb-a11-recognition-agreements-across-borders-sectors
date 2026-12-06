@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Four areas of quality expectation</title>
+  <desc>A navy circle labelled Credential sits in the centre. Four boxes surround it: Issuer quality in cyan at top left, Learning outcomes and level in cyan at top right, Assessment and evidence in orange at bottom left, and Credential integrity in lime at bottom right. Lines connect each box to the circle.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
+  <line x1="260" y1="120" x2="350" y2="195" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="540" y1="120" x2="450" y2="195" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="260" y1="330" x2="350" y2="255" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="540" y1="330" x2="450" y2="255" stroke="#D8E2E9" stroke-width="2"/>
+  <circle cx="400" cy="225" r="65" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="231" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#FFFFFF">Credential</text>
+  <rect x="60" y="60" width="230" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="175" y="106" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Issuer quality</text>
+  <rect x="510" y="60" width="230" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="625" y="96" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Learning outcomes</text>
+  <text x="625" y="118" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">and level</text>
+  <rect x="60" y="310" width="230" height="80" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="175" y="346" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Assessment</text>
+  <text x="175" y="368" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">and evidence</text>
+  <rect x="510" y="310" width="230" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="625" y="356" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Credential integrity</text>
+  <text x="400" y="430" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Colours: cyan providers, orange employers, lime associations and policy</text>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Structure of a recognition agreement</title>
+  <desc>A navy box labelled Recognition agreement at the top. Below it are four boxes in a row: Parties and scope in lime, Quality expectations in cyan, Evidence exchange in orange, and Governance and review in lime. A final line at the bottom reads Annexes: quality criteria, data and evidence formats, contacts.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="250" y="30" width="300" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="72" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="20" fill="#FFFFFF">Recognition agreement</text>
+  <line x1="400" y1="100" x2="400" y2="140" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="100" y1="140" x2="700" y2="140" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="100" y1="140" x2="100" y2="170" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="300" y1="140" x2="300" y2="170" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="500" y1="140" x2="500" y2="170" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="700" y1="140" x2="700" y2="170" stroke="#D8E2E9" stroke-width="2"/>
+  <rect x="20" y="170" width="170" height="110" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="105" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Parties</text>
+  <text x="105" y="238" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">and scope</text>
+  <rect x="215" y="170" width="170" height="110" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="300" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Quality</text>
+  <text x="300" y="238" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">expectations</text>
+  <rect x="415" y="170" width="170" height="110" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="500" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Evidence</text>
+  <text x="500" y="238" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">exchange</text>
+  <rect x="610" y="170" width="170" height="110" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="695" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Governance</text>
+  <text x="695" y="238" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">and review</text>
+  <rect x="20" y="320" width="760" height="70" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="400" y="361" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Annexes: quality criteria, data and evidence formats, contacts</text>
+  <text x="400" y="425" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Colours show the main party type: lime associations and policy, cyan providers, orange employers</text>
+</svg>
